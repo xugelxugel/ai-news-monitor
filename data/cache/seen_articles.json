@@ -1,75 +1,5 @@
 {
   "seen": {
-    "bfed13ff96387e6f1921ba6f56374708": "2026-10-30T02:10:34.489014",
-    "894e10f479342da43aeba9dc83638927": "2026-10-30T02:10:34.489037",
-    "4d3c8f997f6151766cce5e3d8601dbf3": "2026-10-30T02:10:34.489047",
-    "54fd6658b035af325d5996b3df1d6a0f": "2026-10-30T02:10:34.489053",
-    "0564b3c4f66fb2f8c7a933dd497804c5": "2026-10-30T02:10:34.489058",
-    "46440273174f78c2a5184b444eae2b4d": "2026-10-30T02:10:34.489063",
-    "8c4625d05a31770b9bdf4caffd9357d9": "2026-10-30T02:10:34.489068",
-    "8439773cf2844d814c0a34e2da9f70c9": "2026-10-30T02:10:34.489073",
-    "78f7386c8f189b5c229043f5393f9ccc": "2026-10-30T02:10:34.489078",
-    "83e28bbc8602dee9b05f60bb4b316446": "2026-10-30T02:10:34.489083",
-    "4585bce5af53764978e38dc0e4a3a5ba": "2026-10-30T02:10:34.491372",
-    "8c87afc67f74983d92bc0f5bb536a7d2": "2026-10-30T02:10:34.493172",
-    "ee09513d3b256af4c348bb2f55ebe1c4": "2026-10-30T02:10:34.494831",
-    "67918afa799af0d3e2117083cf2963c1": "2026-10-30T02:10:34.496670",
-    "a23e0e04c28f680e64e43f26502b9344": "2026-10-30T02:10:34.497792",
-    "fb19cfa884d929bebaace322743eba4b": "2026-10-30T02:10:34.499498",
-    "ba269d0165e4d82d1356d7beeda82bd9": "2026-10-30T02:10:34.500786",
-    "820a720fcb683d6c9c7ce15f65dda9f9": "2026-10-30T02:10:34.503080",
-    "60144b1613db26a481deb8e80aef478c": "2026-10-30T02:10:34.504901",
-    "223b05929cb398d87f413bb1ea3f537e": "2026-10-30T02:10:34.506331",
-    "c325b4fdaae3283c9d84ce1a25afdd76": "2026-10-30T02:10:34.507392",
-    "db83db5c214c0a3981122c22af6f5a06": "2026-10-30T02:10:34.508419",
-    "c4697c9a899701b6b3171f0512483b64": "2026-10-30T02:10:34.509780",
-    "5d9d7808457b118e410aba114f94234e": "2026-10-30T02:10:34.511191",
-    "72117db35823a11a3966f3c2e3c3737f": "2026-10-30T02:10:34.512558",
-    "f4d2fa0b488ed8551e5764a6ec5c6dd6": "2026-10-30T02:10:34.514334",
-    "804bc5d490b80e765ac0d3e2e8f2b6bf": "2026-10-30T02:10:34.515464",
-    "b2c76de6c6e17d8b25a281091d4a481a": "2026-10-30T02:10:34.517447",
-    "2fd150d54c45f8c00ddd3644704db6ef": "2026-10-30T02:10:34.518786",
-    "38ff379291d6a0fc6874190f60232816": "2026-10-30T02:10:34.520740",
-    "b7b8a5ab90b31fbbacd5e2034fb28770": "2026-10-30T02:10:34.526252",
-    "c34c1901ba8a984ce5493761d333b14e": "2026-10-30T02:10:34.531558",
-    "8c62d4e74d327c780dd27d7340272ab8": "2026-10-30T02:10:34.537069",
-    "143ca7938c909b17562823ab4cc69a6b": "2026-10-30T02:10:34.542025",
-    "a62520d1d9254ecdf1a8d67da575c2a3": "2026-10-30T02:10:34.546974",
-    "549b225e54f95467efb884fa7d9ad01d": "2026-10-30T02:10:34.551847",
-    "b12507355cc7594a3058e57e479401e3": "2026-10-30T02:10:34.556775",
-    "b7ab74d23bd655feec268c4b84cb7d81": "2026-10-30T02:10:34.563856",
-    "751fae2220392909a76a5604bb5bb4b9": "2026-10-30T02:10:34.569886",
-    "f63e60c3f42408634981d4c807e275b4": "2026-10-30T02:10:34.575902",
-    "5d1ffabf235ef34633907fc3def6ab5d": "2026-10-30T02:10:34.581920",
-    "c28da6337765cc3d425555da27727d81": "2026-10-30T02:10:34.588024",
-    "eb64e69b1e22bf917f124b41e5c0b611": "2026-10-30T02:10:34.593994",
-    "c843565cf71390b845bf56f31284510d": "2026-10-30T02:10:34.600315",
-    "ad89bfcfe1e46359ef052ae528585fd7": "2026-10-30T02:10:34.606073",
-    "af666c65cd7f8aba0b3a38d02f48a9b2": "2026-10-30T02:10:34.613172",
-    "9d0fa2f0ca3b195dbce554c1ffb32a54": "2026-10-30T02:10:34.619173",
-    "d18de8731f7bc9c3b553cc5df43fb554": "2026-10-30T02:10:34.625255",
-    "6b57dd243b12c027cb2987c3e2ce872f": "2026-10-30T02:10:34.630909",
-    "770b63edaaa52a3c60632d11881ba078": "2026-10-30T02:10:34.636629",
-    "34735aa9bccd8137567e1422f133ff5b": "2026-10-30T02:10:34.643279",
-    "0e98a25a15d0886cb305c024808d842c": "2026-10-30T02:10:34.648656",
-    "21b1571052e5136358bd2dd4943f5ae8": "2026-10-30T02:10:34.653672",
-    "1e03ca118d2af3427484b2732eb5b1bb": "2026-10-30T02:10:34.659386",
-    "bb1dd270a959edd76213d513964a9a50": "2026-10-30T02:10:34.665409",
-    "e87e22311387de75d1843d5a79f13eaf": "2026-10-30T02:10:34.671547",
-    "02654cab1b22b85ebb065550bff787f5": "2026-10-30T02:10:34.678268",
-    "71d049457bd4acbdccbae987a5a748f6": "2026-10-30T02:10:34.684020",
-    "8714d59af7a2393ee8f7182770b7c57f": "2026-10-30T02:10:34.694494",
-    "a44dcc3cdab2f3696d76d306afa52350": "2026-10-30T02:10:34.701930",
-    "3a8378229b678bd69567e263d101f585": "2026-10-30T02:10:34.711610",
-    "910acc4ba0ddb1fe5928b47ff9cd91cf": "2026-10-30T02:10:34.723951",
-    "99ba12c35249ec211aed38970edd2f14": "2026-10-30T02:10:34.736045",
-    "cdd33200c579f98982a23435a0004e91": "2026-10-30T02:10:34.749603",
-    "d9cea3cd72c7f8674fc46d16271ec8eb": "2026-10-30T02:10:34.758318",
-    "9b82167f72107ba52ff8d7e918f04119": "2026-10-30T02:10:34.770196",
-    "01eac2743b74c33e54d5310b86ccabda": "2026-10-30T02:10:34.780539",
-    "b33971d5a997b182e8dfdcc46f078f59": "2026-10-30T02:10:34.789888",
-    "44d3bd16459251136ed95feb415404c3": "2026-10-30T02:10:34.801724",
-    "47bdf01190d7175917cb8b2a1d24aa84": "2026-10-30T02:10:34.812270",
     "ffe1ba5a47188fc37335e28b26d2861f": "2026-10-31T01:52:47.238045",
     "ffde722614df1516bda085e035b045fe": "2026-10-31T01:52:47.238067",
     "22e8c569cc060b0a709633838a5430c5": "2026-10-31T01:52:47.238074",
@@ -1924,319 +1854,33 @@
     "210335091e5c42fc1ae83efff0a2a2a4": "2026-11-28T04:18:49.103929",
     "d5735249d77dc9321168d22439d08c19": "2026-11-28T04:18:49.108688",
     "1aabe111d0891ecabe50f1267b65d2a8": "2026-11-28T04:18:49.113952",
-    "6abef93b8b1f7527ce656855ab436289": "2026-11-28T04:18:49.120438"
+    "6abef93b8b1f7527ce656855ab436289": "2026-11-28T04:18:49.120438",
+    "6ff4983a85a14d49a63d1dd94e913cb5": "2026-11-29T03:20:08.243253",
+    "68423e5cf564057f9285e724c50fb034": "2026-11-29T03:20:08.243273",
+    "e4d613bdad9090d7ccfb57c27a5cfd9e": "2026-11-29T03:20:08.243281",
+    "3987c4544cdffb28c141fc896271fa73": "2026-11-29T03:20:08.243287",
+    "d3778604bcc77de9496a556ce4a82fe2": "2026-11-29T03:20:08.243292",
+    "b1830e621f9f669516c3377229e63bba": "2026-11-29T03:20:08.243893",
+    "82255c15294542c7d4fe5e81ba8cb429": "2026-11-29T03:20:08.244744",
+    "57e731944484b807857e441acd7582ab": "2026-11-29T03:20:08.245339",
+    "faaaab101dea697daf068aefab4475cb": "2026-11-29T03:20:08.245730",
+    "d0d897e39c8b66b1b485e636c2ce5c63": "2026-11-29T03:20:08.246433",
+    "fe0929ed6a70eeaaeb2ea3e1d81c59a0": "2026-11-29T03:20:08.247359",
+    "bd2a9c4df9a1053f9b96d4270444fe2f": "2026-11-29T03:20:08.248023",
+    "2d6f19727786849cde1955f1142bdef8": "2026-11-29T03:20:08.248635",
+    "84632aaeb7616006923f5e82c089967a": "2026-11-29T03:20:08.249210",
+    "885ae036a53150096fd13ca6f3b895fd": "2026-11-29T03:20:08.250115",
+    "28c96c827c0a2e84bc084603086066b0": "2026-11-29T03:20:08.251986",
+    "a1032d0513a378fd673a8e6e198bf00f": "2026-11-29T03:20:08.253469",
+    "bb046bf44364c1af4bb36af232ac1f48": "2026-11-29T03:20:08.255368",
+    "4e028aef82054e26308aba82487f99c9": "2026-11-29T03:20:08.257134",
+    "dfb3789390bbf3dafc0a63db3eb6df92": "2026-11-29T03:20:08.259621",
+    "ace3d61d36c5785a37411a05d6b37e89": "2026-11-29T03:20:08.262035",
+    "524f9460bc554d0238841c4171d6d7ba": "2026-11-29T03:20:08.265232",
+    "2f7404563aa54c35bf996a26ea54d147": "2026-11-29T03:20:08.267907",
+    "ee6f43d759e068c3ed613c9d79507e5a": "2026-11-29T03:20:08.271007"
   },
   "today_articles": {
-    "2026-11-27": [
-      {
-        "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-        "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-        "source": "TechCrunch",
-        "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-        "published": "2026-11-26T20:03:54+00:00"
-      },
-      {
-        "title": "Is Alice Huang a spy or not?",
-        "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-        "source": "TechCrunch",
-        "summary": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-        "published": "2026-11-26T20:00:00+00:00"
-      },
-      {
-        "title": "X finally gets parental controls after 20 years",
-        "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-        "source": "TechCrunch",
-        "summary": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-        "published": "2026-11-26T19:31:50+00:00"
-      },
-      {
-        "title": "A month with the iPhone Duo has changed how I use my phone",
-        "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-        "source": "TechCrunch",
-        "summary": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-        "published": "2026-11-26T17:00:00+00:00"
-      },
-      {
-        "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-        "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-        "source": "TechCrunch",
-        "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-        "published": "2026-11-26T16:00:00+00:00"
-      },
-      {
-        "title": "Netflix’s coziest show has made a very quiet return",
-        "url": "https://www.theverge.com/entertainment/1043489/midnight-diner-season3",
-        "source": "The Verge",
-        "summary": "The bigger Netflix gets, the easier it is to miss stuff. This is true of all digital platforms, of course, but it's especially true of Netflix of late, as the streaming service's lineup now also includes a growing library of reality shows, live-programming, and even games. It makes it easy for some of the best […]",
-        "published": "2026-11-26T21:00:00+00:00"
-      },
-      {
-        "title": "The Garmin Forerunner 265S is down to $300, its best price of the year",
-        "url": "https://www.theverge.com/gadgets/1042483/garmin-forerunner-265s-fitness-tracker-wearable-deal-sale-black-friday",
-        "source": "The Verge",
-        "summary": "The Forerunner 265S may not be the newest or flashiest Garmin, but it’s one that I’ve always loved most in testing. For runners with smaller wrists, it fits nicely. The battery life is pretty good thanks in part to its OLED touchscreen. When I reviewed it a few years ago, I called it the Goldilocks […]",
-        "published": "2026-11-26T19:00:00+00:00"
-      },
-      {
-        "title": "Android app developers will soon have to share their address publicly",
-        "url": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-        "source": "The Verge",
-        "summary": "Independent Android app developers are worried about their privacy after Google announced that from next year many of them will be required to share a phone number and address publicly. The policy change is intended to meet European Union regulations under the Digital Services Act, but Google says contact details will be made public worldwide. […]",
-        "published": "2026-11-26T17:06:24+00:00"
-      },
-      {
-        "title": "Federal judge blocks the FCC from reviewing ABC’s licenses early",
-        "url": "https://www.theverge.com/policy/1043116/fcc-disney-abc-broadcast-licenses-review-early-judge-block",
-        "source": "The Verge",
-        "summary": "US District Judge Loren AliKhan has blocked the Federal Communications Commission from conducting an early review of ABC's broadcast licenses in a preliminary injunction, and rejected its efforts to dismiss ABC's First Amendment lawsuit. ABC has accused the FCC of violating its free speech rights and claims the agency \"waged a retaliatory campaign\" against the […]",
-        "published": "2026-11-26T16:38:00+00:00"
-      },
-      {
-        "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Black Friday",
-        "url": "https://www.theverge.com/gadgets/1041762/best-black-friday-streaming-deals-2026",
-        "source": "The Verge",
-        "summary": "Black Friday isn’t just a good time to save on a new TV but also a chance to spend less on what you watch on it. The shopping holiday often brings steep streaming discounts, and this year is no exception, with some streamers offering more than 50 percent off. HBO Max, Apple TV, and Hulu […]",
-        "published": "2026-11-26T16:00:00+00:00"
-      },
-      {
-        "title": "GTA VI developers vote against unionization",
-        "url": "https://www.theverge.com/games/1043169/rockstar-games-union-vote-iwgb",
-        "source": "The Verge",
-        "summary": "Workers at Grand Theft Auto VI developer Rockstar Games won't unionize, after the vote for a formal recognition agreement failed, with only 25 percent of votes in favor of unionization. The Independent Workers Union of Great Britain (IWGB) said that Rockstar workers in the union will continue organizing even without formal recognition. Voting ran from […]",
-        "published": "2026-11-26T15:55:24+00:00"
-      },
-      {
-        "title": "Why GTA VI’s version of Florida feels so real",
-        "url": "https://www.theverge.com/entertainment/1042629/gta-6-city-design",
-        "source": "The Verge",
-        "summary": "There are plenty of reasons why Grand Theft Auto VI is so popular: the 13 years of anticipation, the relatable lead characters and romantic storyline, the sheer level of depth. But another major factor is the sense of place. The GTA series is unmatched when it comes to re-creating the feeling of a bustling, real-world […]",
-        "published": "2026-11-26T15:00:00+00:00"
-      },
-      {
-        "title": "Here’s where you can save (a little) on the Ocarina of Time remake",
-        "url": "https://www.theverge.com/gadgets/1040110/zelda-ocarina-of-time-switch-2-black-friday-2026-deal-sale",
-        "source": "The Verge",
-        "summary": "A lot of people have The Legend of Zelda: Ocarina of Time for the Nintendo Switch 2 on their holiday wishlist. In case you haven’t bought it yet, I wanted to share some small but welcome deals happening on the physical and digital versions of the game. Costco members can currently grab the cartridge edition […]",
-        "published": "2026-11-26T14:00:00+00:00"
-      },
-      {
-        "title": "Jensen Huang Is Back, and So Is His Plaque at Denny’s",
-        "url": "https://www.nytimes.com/2026/11/26/business/dennys-jensen-huang-nvidia-plaque.html",
-        "source": "NYT Technology",
-        "summary": "The chain said it had restored a plaque honoring Mr. Huang above a booth in San Jose, Calif., after he was reinstated at Nvidia, the company he is said to have co-founded while eating there.",
-        "published": "2026-11-26T21:25:16+00:00"
-      },
-      {
-        "title": "Nvidia Halts Sales to Southeast Asia as U.S. Tightens China Restrictions",
-        "url": "https://www.nytimes.com/2026/11/26/business/nvidia-southeast-asia-sales.html",
-        "source": "NYT Technology",
-        "summary": "The shipping halt, which hit four countries, follows a new U.S. rule that would require licenses for companies in the countries to buy advanced A.I. chips.",
-        "published": "2026-11-27T02:45:41+00:00"
-      },
-      {
-        "title": "Philippine Trade Deficit Hits Record as Imports Soar 50%",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-27/philippine-trade-deficit-hits-record-as-imports-soar-50",
-        "source": "Bloomberg Technology",
-        "summary": "The Philippines posted a record trade deficit in October as a 50% surge in imports outpaced another sharp rise in exports.",
-        "published": "2026-11-27T04:01:23+00:00"
-      },
-      {
-        "title": "SoftBank Group’s ¥1 Trillion Retail Bond Shows More Credit Risk",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-27/softbank-group-s-1-trillion-retail-bond-shows-more-credit-risk",
-        "source": "Bloomberg Technology",
-        "summary": "SoftBank Group Corp.’s rising credit risk is starting to show up in its ¥1 trillion ($6.3 billion) retail bond, which had remained relatively resilient even as its overseas bond spreads widened sharply.",
-        "published": "2026-11-27T03:56:58+00:00"
-      },
-      {
-        "title": "Foreign Funds on Pace for Record Taiwan Stock Exodus in AI Rout",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-27/foreign-funds-on-pace-for-record-taiwan-stock-exodus-in-ai-rout",
-        "source": "Bloomberg Technology",
-        "summary": "Foreign investors dumped a record amount of Taiwanese stocks so far in November, underscoring how heavily the global AI bellwether has been battered by the pullback in tech shares.",
-        "published": "2026-11-27T03:53:31+00:00"
-      },
-      {
-        "title": "China’s Industrial Profits Jump at Fastest Pace in Five Months",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-industrial-profits-jump-at-fastest-pace-in-five-months",
-        "source": "Bloomberg Technology",
-        "summary": "Earnings growth at China’s industrial enterprises hit a five-month high in October, as higher commodity costs and demand for artificial intelligence products continued to prop up prices.",
-        "published": "2026-11-27T02:18:43+00:00"
-      },
-      {
-        "title": "Counterpoint on China's AI Progress Under Chip Curbs",
-        "url": "https://www.bloomberg.com/news/videos/2026-11-27/counterpoint-on-china-s-ai-progress-under-chip-curbs-video",
-        "source": "Bloomberg Technology",
-        "summary": "Wei Sun, Principal Analyst for AI at Counterpoint Research, discusses the outlook for Chinese internet giants and leading AI labs as updated US chip controls further restrict access to the advanced semiconductors needed to train frontier AI models.\n\nShe speaks with Annabelle Droulers on Bloomberg: Tech Asia. (Source: Bloomberg)",
-        "published": "2026-11-27T02:17:51+00:00"
-      },
-      {
-        "title": "China Hedge Fund Star Builds Operating System Kernel for AI",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-27/china-hedge-fund-star-builds-operating-system-kernel-for-ai",
-        "source": "Bloomberg Technology",
-        "summary": "An artificial intelligence startup founded by one of China’s most successful hedge fund managers is preparing to release its first product – the core of an operating system designed for AI agents rather than humans.",
-        "published": "2026-11-27T01:29:38+00:00"
-      },
-      {
-        "title": "Holidays to Test AI Shopping Bots From Google, Amazon, Meta and OpenAI",
-        "url": "https://www.bloomberg.com/news/features/2026-11-26/holidays-to-test-ai-shopping-bots-from-google-amazon-meta-and-openai",
-        "source": "Bloomberg Technology",
-        "summary": "Google, Amazon, Meta and OpenAI all want to help pick your holiday gifts. Whose advice will shoppers take?",
-        "published": "2026-11-26T22:00:04+00:00"
-      },
-      {
-        "title": "Musk Says He’ll Give US Children Another SpaceX Share Every Year",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-26/musk-says-every-us-kid-to-get-two-spacex-shares-doubling-pledge",
-        "source": "Bloomberg Technology",
-        "summary": "Elon Musk and SpaceX will give every child in the US another share in the space exploration company every year, according to a post on X from the world’s richest man.",
-        "published": "2026-11-26T04:52:54+00:00"
-      },
-      {
-        "title": "TDK Bets on AI Data Centers and Robots to Fuel Sensor Growth",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-26/tdk-bets-on-ai-data-centers-and-robots-to-fuel-sensor-growth",
-        "source": "Bloomberg Technology",
-        "summary": "TDK Corp. is preparing to boost production of its high-end magnetic sensors, seeking to capitalize on widening use of the components in cars, humanoid robots and AI data centers.",
-        "published": "2026-11-26T21:00:00+00:00"
-      },
-      {
-        "title": "Netherlands to Fight Rollout of Proposed US Curbs on ASML",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-26/netherlands-plans-to-fight-rollout-of-proposed-us-curbs-on-asml",
-        "source": "Bloomberg Technology",
-        "summary": "The Dutch government said it will resist US plans to further restrict ASML Holding NV’s sales to China, calling the proposed rules a threat to Europe’s most valuable company and widening a rift with Washington.",
-        "published": "2026-11-26T12:23:12+00:00"
-      },
-      {
-        "title": "SAP Weighs Cutting at Least 10,000 Positions in AI Restructuring",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring",
-        "source": "Bloomberg Technology",
-        "summary": "SAP SE is preparing a plan to eliminate at least 10,000 positions to transform its software business for the artificial intelligence era, according to people familiar with the matter.",
-        "published": "2026-11-26T16:15:48+00:00"
-      },
-      {
-        "title": "FIFA Says Hackers Accessed Personal Data in Cyberattack",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-26/fifa-says-hackers-accessed-personal-data-in-cyberattack",
-        "source": "Bloomberg Technology",
-        "summary": "FIFA was targeted by a cyberattack that resulted in hackers accessing “personal and business information,” the football governing body said in a statement on Thursday.",
-        "published": "2026-11-26T13:42:17+00:00"
-      },
-      {
-        "title": "QRT to Merge $2 Billion Hedge Fund With Flagship Qube Strategy",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-26/qrt-to-merge-2-billion-hedge-fund-with-flagship-qube-strategy",
-        "source": "Bloomberg Technology",
-        "summary": "Qube Research & Technologies, one of the fastest growing investment firms in the world, is set to merge its crypto-focused money pool with its flagship hedge fund strategy.",
-        "published": "2026-11-26T12:51:20+00:00"
-      },
-      {
-        "title": "Africa’s Intra-Continental Trade Hit $213.8 Billion But Faces Payment Barriers",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-26/africa-s-intra-continental-trade-hit-213-8-billion-but-faces-payment-barriers",
-        "source": "Bloomberg Technology",
-        "summary": "The value of trade between African nations rose about 6% last year to $213.8 billion, but accounted for only 14.6% of the continent’s total trade due to regional economic integration challenges, according to a study.",
-        "published": "2026-11-26T12:40:00+00:00"
-      },
-      {
-        "title": "StanChart’s Crypto Custody Unit Suffers Data Breach",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-26/stanchart-s-crypto-custody-unit-suffers-data-breach",
-        "source": "Bloomberg Technology",
-        "summary": "Standard Chartered’s crypto custody subsidiary Zodia Custody Ltd. said it had suffered a security breach, exposing some client and staff information.",
-        "published": "2026-11-26T12:24:38+00:00"
-      },
-      {
-        "title": "TrustedRouter Aims to Give Companies Greater Privacy With AI",
-        "url": "https://www.bloomberg.com/news/newsletters/2026-11-26/trustedrouter-aims-to-give-companies-greater-privacy-with-ai",
-        "source": "Bloomberg Technology",
-        "summary": "The startup offers companies a way to keep employees’ AI use private from model makers",
-        "published": "2026-11-26T12:02:01+00:00"
-      },
-      {
-        "title": "Investec Sees Opportunities in Three Key AI Buckets",
-        "url": "https://www.bloomberg.com/news/videos/2026-11-26/investec-sees-opportunities-in-three-key-ai-buckets-video",
-        "source": "Bloomberg Technology",
-        "summary": "Jimmy Muchechetere, equity research analyst at Investec, says the AI trade isn't over and there are value opportunities across the spectrum. He speaks on Bloomberg Television. (Source: Bloomberg)",
-        "published": "2026-11-26T09:40:56+00:00"
-      },
-      {
-        "title": "Marc Levinson on How UPS Created Modern Logistics",
-        "url": "https://www.bloomberg.com/news/videos/2026-11-26/marc-levinson-on-how-ups-created-modern-logistics-video",
-        "source": "Bloomberg Technology",
-        "summary": "UPS was founded nearly a century ago in the basement of a Seattle saloon by James E. Casey and his business partner Claude Ryan. It is now hard to imagine modern, globalized life, and the logistics required to prop it up, without the innovations Casey and his partners at UPS cooked up during the company's early decades. Marc Levinson has just written a biography of Casey and the company he founded — UPS Man: James E. Casey and the Creation of Modern Logistics — which was a lot harder to do th...",
-        "published": "2026-11-26T09:12:58+00:00"
-      },
-      {
-        "title": "Polish defence ministry to sign agreement with Palantir on Friday",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMVYxMVNENzdjcUtUSWdqcXBwVzVhNDNhRkRrdy1PbVZuWG1YYld1Z1dETUtqX01icTZkN1JBaUhDMmpRNE52T09tM0ZLSFFWal9XTnhwdGZId2xOSUhuZVdZVjdVQzNldlZrWEVRYnIyeGlXRVRjU1lmQmFyaDQyY2t3Zk12dzF5VmtQb3pnZjF3NlI5YkJkNml5cDB6R3M0aVBIdVZpVkhfdw?oc=5",
-        "source": "Reuters Technology",
-        "summary": "Polish defence ministry to sign agreement with Palantir on Friday Reuters",
-        "published": "2026-11-26T15:53:48+00:00"
-      },
-      {
-        "title": "SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUhZaXItb2lOYVhHRHBoUkpGZFM2Y0ZpQ1dSN3QwUnEyQlBKdmlRVG9fdFM5WS1UNm41dGZnRVhyY1FIbjBvOUNFWEREN1F4S1l1amVSUGFheGl4N1NNbk1ieF9HU3N0azQ1djN1bjA2RWhIc1VhVWVWb0RVbG1HMVlPbFQyb0N5N1ZLTUVZeXlxMDk4d3d0UHh1ajdZeWd3ekx5TU52Z3BDaXdhOU9uN3dtd1lLMXM?oc=5",
-        "source": "Reuters Technology",
-        "summary": "SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports Reuters",
-        "published": "2026-11-26T16:56:45+00:00"
-      },
-      {
-        "title": "AI agents used in five cyber attacks in Switzerland, government says",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObHJoZUpFSGFNc09VMDVnYmkxbEhyaUdhN0J1ZHc5c1BWbGxmb3VOZ1NWbGI5cVZ0MG1oMG9TMThva25SLXhBTlN1cnpjeXFfYnBhVEtzUHdZVi1pSDJWS2dvdXlkanBQdUU3dUNLT1VPUnNGb05UeE1VVzhYVktfR0ppdGJ3UFg0OERkaVhyRFFkcFRUa09fM1BGMUxpQXl4dldoWlI5bXBsNldXVnBUMU5pQXU?oc=5",
-        "source": "Reuters Technology",
-        "summary": "AI agents used in five cyber attacks in Switzerland, government says Reuters",
-        "published": "2026-11-26T12:50:31+00:00"
-      },
-      {
-        "title": "Nio says AI use could lift gross margin by 10 percentage points",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZVk4Z3NFNkE2YmZPQVVvVlhOa3RNODFIZFF0QU1OVFBjMTNkTkpvUTRRRGt0bF81UUtQTmsxVTMtLTRYMktYRlF2dGRHTGtLQnVoYkIzSGhvYVFkVGdxVlNYUERJSlJXTHFYdlpLZ1RuU09qV0lHTU5xb0loUER2YU82ZUt3amNkaXFLZmNZRnhQc2NERmRva2taeFJHMlRYSUU3ZzFjTzdoWERnY2FV?oc=5",
-        "source": "Reuters Technology",
-        "summary": "Nio says AI use could lift gross margin by 10 percentage points Reuters",
-        "published": "2026-11-25T14:07:45+00:00"
-      },
-      {
-        "title": "Kazakhstan boosts AI cooperation with Russia, which is hungry for advanced US chips",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUmRrMnRZNThoLUtNVGFhaXJMeG1NaWZ1YXVxS1l2UkczbFZJcUxUWFJSQkF0RlJiczJwQkFPNlV2RDFRaV9DdlVXbFRKb0ZQSFQyODNTZ3Btdy1nOGFfVzJCdzI1cHk4dm12ZDdLYmZOeDVLQ0VlUnNucm1JNHdsdnFZS3liQTVxTVg4MUlaOEJGSG13d2gyV2ZiaUdFWkF2QWdhSEhuZ08yRktJTC1pZDJMbTQ3TmhmLVZwUkZrSVJUenhjMTVrM0tSNA?oc=5",
-        "source": "Reuters Technology",
-        "summary": "Kazakhstan boosts AI cooperation with Russia, which is hungry for advanced US chips Reuters",
-        "published": "2026-11-26T18:52:09+00:00"
-      },
-      {
-        "title": "EU may vote on authorising Tesla assisted-driving system at Dec 15 meeting",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3lJb1RJcmNiUVg2OE50cFI4YUM0M2Y1RkpMUko4TlRNQkZMVWlqbEFaT3FjVlBBWl9SS2ViUjM2VThnUHB5NDhnd0FoWFluaU5WTFJNYjkwZUowM0E5ZkVhWFZMdmJ4TGE2X2JxS2FCbWktRW9rVHNRZjNnY2NHR0pZc2pxazV1allrQ3lSc2VESk0xMUROSDhOT1BLYlRvUnZSejhDcHRRemxORHpWSFpUZ0cxUQ?oc=5",
-        "source": "Reuters Technology",
-        "summary": "EU may vote on authorising Tesla assisted-driving system at Dec 15 meeting Reuters",
-        "published": "2026-11-26T15:57:49+00:00"
-      },
-      {
-        "title": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5",
-        "source": "Reuters Technology",
-        "summary": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say Reuters",
-        "published": "2026-11-26T07:19:00+00:00"
-      },
-      {
-        "title": "Nasdaq, S&P 500 slip following Monday's Nvidia-fueled rally",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSTdTSVk1YVg0WC1SRVJKVW1XYTZJbjRhRVctYkNzZHZRcW5TaVE3MVdSd2JfYUNaV3otX1FzR1lxYkwyWWZtbS1ONDdiem9UVUI0ckV6c2tiOEt0TGViNlUxZFdSeDV0aVJ4cjZkSkE5Nk9veE1UTmxad0xxaXhScndGMV9IdWVrNUpOQnY0Y0hXVmpZVFgwbTFQMDZiX0NqdExaejlYMzJnbjg?oc=5",
-        "source": "Reuters Technology",
-        "summary": "Nasdaq, S&P 500 slip following Monday's Nvidia-fueled rally Reuters",
-        "published": "2026-11-24T10:52:00+00:00"
-      },
-      {
-        "title": "Musk pledges two SpaceX shares for every US child in $18 billion AI charm offensive",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNklmekFZWmFURnFwVlBHa2FlTGZwYkxaSkNSRUxMV2lsanFDc2hkdGF1RGhHWlJoUTBicHFXY1B3dWxHa0xmdU5mYzFBbGpYN3Z5N2xTS2U1bVBJeVZQVHRucldkRVhsVlVfNldnTWpRclIzSjJQa0tMMnBFVGhDTS1HYzdwVlctaXowdDJtdVJaNkxLcXo2Tk9Odi1XZnI0c1JScHZycXhWRUNUZmQ4?oc=5",
-        "source": "Reuters Technology",
-        "summary": "Musk pledges two SpaceX shares for every US child in $18 billion AI charm offensive Reuters",
-        "published": "2026-11-26T04:15:00+00:00"
-      },
-      {
-        "title": "Jensen Huang's return to Nvidia fuels Washington fight over China's chip access",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNV3BLV01MMXl1a2FaazhNYWFseVlPZ2g0ZnBwdnI5aFdkV1pHR19QdzZQWDk4YlJMOFZtZk9PbVlwbmU1WXpXWjFHaHVfX3c0SVd5WHFRM0s3eW9EcUE1S1RTYUFxLXBvQmthZFFNYkFNRy1EeHNyM2gyT0prRzNPWEVPaGVGMFo2c1E1eTljc212bU5qY3EtdnlDN01WSTdnRjZOYkZKdW1lcmttSlcwazFrSFlidExMay1iTHlXaW1TQVBIUVE?oc=5",
-        "source": "Reuters Technology",
-        "summary": "Jensen Huang's return to Nvidia fuels Washington fight over China's chip access Reuters",
-        "published": "2026-11-25T11:03:00+00:00"
-      },
-      {
-        "title": "China's Huawei convicted in sprawling US criminal trial over Iran business",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSmhBaGpBTEdjQXR4UmRuMy1KVWY0anJiNkxHQ2NVTjBFbWc4RE5MRk5KU1lzZ1BKMVNKVUNRV3hlRmxtYWc0cmlpSlAxWkJDXzBhdjFqY0RfbE54clBNU1hDODJjbEk2ZENVMWtuM3F6VVZjWGpDZXNhZGowZW1UNUlLWGJSU0tYbXhlYU8xRkYweTJrd1JsM0pDdzd3UkM1ZkpTSXdHYTkxQjNzNlhfU2pTcXExSlFJ?oc=5",
-        "source": "Reuters Technology",
-        "summary": "China's Huawei convicted in sprawling US criminal trial over Iran business Reuters",
-        "published": "2026-11-25T12:57:00+00:00"
-      }
-    ],
     "2026-11-28": [
       {
         "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
@@ -2552,6 +2196,176 @@
         "source": "Reuters Technology",
         "summary": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand Reuters",
         "published": "2026-11-27T13:44:17+00:00"
+      }
+    ],
+    "2026-11-29": [
+      {
+        "title": "Iran reportedly used Starlink in military operations against U.S.",
+        "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+        "source": "TechCrunch",
+        "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+        "published": "2026-11-28T22:28:01+00:00"
+      },
+      {
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "source": "TechCrunch",
+        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "published": "2026-11-28T20:45:00+00:00"
+      },
+      {
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "source": "TechCrunch",
+        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "published": "2026-11-28T17:46:47+00:00"
+      },
+      {
+        "title": "This new sports app is designed specifically for women’s sports",
+        "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+        "source": "TechCrunch",
+        "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+        "published": "2026-11-28T16:43:39+00:00"
+      },
+      {
+        "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+        "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+        "source": "TechCrunch",
+        "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+        "published": "2026-11-28T14:00:00+00:00"
+      },
+      {
+        "title": "Almost every great Black Friday deal is still available",
+        "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+        "source": "The Verge",
+        "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, […]",
+        "published": "2026-11-29T00:29:18+00:00"
+      },
+      {
+        "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+        "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+        "source": "The Verge",
+        "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, […]",
+        "published": "2026-11-28T21:15:00+00:00"
+      },
+      {
+        "title": "A tech girlie’s Black Friday guide to fabulous nails",
+        "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+        "source": "The Verge",
+        "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime […]",
+        "published": "2026-11-28T20:15:00+00:00"
+      },
+      {
+        "title": "People are pissed about Shrek 5’s new look",
+        "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+        "source": "The Verge",
+        "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even […]",
+        "published": "2026-11-28T20:04:57+00:00"
+      },
+      {
+        "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+        "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+        "source": "The Verge",
+        "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our favorite, the Birdbuddy Nook, is on sale directly from […]",
+        "published": "2026-11-28T19:15:00+00:00"
+      },
+      {
+        "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "source": "The Verge",
+        "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+        "published": "2026-11-28T18:54:58+00:00"
+      },
+      {
+        "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
+        "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
+        "source": "The Verge",
+        "summary": "Thanks to a lingering Black Friday promo, Nimble’s 10,000mAh SharePower portable charger is available from Nimble and Amazon (for Prime members) for $59.96 ($20 off), which is the lowest price we’ve seen for the clever charging gadget. The discount extends to all four colors, too, though the blue hue is currently only available directly from […]",
+        "published": "2026-11-28T18:15:00+00:00"
+      },
+      {
+        "title": "You can get a Pixel 11 Pro for what flagship phones used to cost",
+        "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
+        "source": "The Verge",
+        "summary": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment […]",
+        "published": "2026-11-28T17:15:00+00:00"
+      },
+      {
+        "title": "Here’s what other Verge readers bought during Black Friday",
+        "url": "https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday",
+        "source": "The Verge",
+        "summary": "We’ve covered a lot of deals so far that we think are fantastic during Black Friday, but readers gravitated to some more than others. Price is a major factor, unsurprisingly, but for the holidays, some people care more about novelty above all else. They just want to gift something cool (or get something nice for […]",
+        "published": "2026-11-28T16:17:05+00:00"
+      },
+      {
+        "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
+        "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
+        "source": "The Verge",
+        "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress party […]",
+        "published": "2026-11-28T16:04:47+00:00"
+      },
+      {
+        "title": "United Fidelity Shut in Biggest US Bank Failure in Two Years",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years",
+        "source": "Bloomberg Technology",
+        "summary": "US federal regulators closed down Indiana-based United Fidelity Bank on Friday after finding the lender was likely unable to pay its obligations, the country’s largest bank failure in two years.",
+        "published": "2026-11-28T06:24:35+00:00"
+      },
+      {
+        "title": "Walmart Leans on Value and AI for Holidays",
+        "url": "https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video",
+        "source": "Bloomberg Technology",
+        "summary": "Walmart says shoppers remain resilient but are being thoughtful about holiday spending, seeking value on everything from meals and toys to fashion and beauty. On Bloomberg This Weekend, Walmart Chief Merchandising Officer Julie Barber tells host Lisa Mateo how the retailer is using its Sparky AI assistant to help customers research gifts, plan meals and shop more conveniently. (Source: Bloomberg)",
+        "published": "2026-11-28T12:53:54+00:00"
+      },
+      {
+        "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
+        "source": "Bloomberg Technology",
+        "summary": "Alphabet Inc.’s Google has expressed interest in renting more computing capacity from SpaceX, Elon Musk said on social media early Saturday without elaborating.",
+        "published": "2026-11-28T12:41:48+00:00"
+      },
+      {
+        "title": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
+        "source": "Bloomberg Technology",
+        "summary": "Thailand is set to issue a ban on Monday on exports of chemicals used in rare-earth mining in Myanmar, after elevated arsenic levels in rivers in the north raised a public health alarm.",
+        "published": "2026-11-28T09:38:43+00:00"
+      },
+      {
+        "title": "Germany's Schwarz Digits bets on flexible cloud to challenge Big Tech",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGtCQ3VPaUh6SFY3TEJkbGFXZUs2OXBnZGNUbFVnY1kycUZrQU54UGZQVFcwVGFNUjVfZ0JxT2Z4eGh3SFNGM25IMFU2ZDBxVFdSbW5SeGQ5WEpRZjVwazh0Z1E4aFF0Ny0xSjBVVHlscjdXOVAxTFhSWUlGNVlJRThiY2t3YWpWX3paSXNlZkp3QkFMdVdOYUVzMEwwWFpnUE5iLVJiRVVQcVdNbVE?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Germany's Schwarz Digits bets on flexible cloud to challenge Big Tech Reuters",
+        "published": "2026-11-27T15:50:15+00:00"
+      },
+      {
+        "title": "Japan's data centre boom faces growing revolt from urban residents",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlVCUVVnb3Y5Yl9xbDVqMG5uX2Vtb2NEVWhlQTE5MHkwT1dsNDlVSUl1b0NmWVAxR3k5MFJJdk01WEtta2tCQWc5M1BhUGY3MUpXNlliWlVyaldFTUpCdmFDdVpNYWpqTTNuS1BxcE5HWkNkUkZmMi1oOTZJdjhOWm00bms2M0xaeUdnaS1EZjU1b3RPZW45WTFpU3B5dDRaZVdWTTZ2ZE9HZ2xCUjI2VUFfVzBUM0Q5Z1JtQVFSN01zaG9o?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Japan's data centre boom faces growing revolt from urban residents Reuters",
+        "published": "2026-11-25T23:02:00+00:00"
+      },
+      {
+        "title": "Virginia, Oregon sue Musk's SpaceX over Grok AI's creation of child sexual abuse images",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnVxU21QWWFOSHYzcW1sajgxS25DUndFTGd6dTh6UzdyaFR5U0QtMWlROWIxZ01IcU0wNG5FLXRaMWZoS1o0dHhEUUFiaDItWFVIbE01S1pTbDZxYVZGN1hMaHlNYXBZck84N3JPaW1xcW5VMHdNeFBHSWZmRVN6MzlHZjdEcl8wTkVERGhBU3M0dVBXSHBFUHNpM1pCc1Q0MV9HTWlveVJSV1hiSEFaWjJDMEI0b2p2bzBIZEdrampIVFlVWEE?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Virginia, Oregon sue Musk's SpaceX over Grok AI's creation of child sexual abuse images Reuters",
+        "published": "2026-11-23T20:28:29+00:00"
+      },
+      {
+        "title": "Investors see rising risk of SoftBank default as pressure grows on AI bets",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbXByeGEwLTVxU195LU1WRUprSnI4cU1EaWQtRFF1QUNfQnU3TlN3VlYyVjlvUHFkc09mQVV6eHlLemN4d3BfcnJ2c1pmT2Q2NlAyZ2oxMlRjbjFHd0JKNDZNRFhCWTl0dkZYZXRuSnB4X3lUSmh1RjdZdjM3VndxN2xpX21kSnNYTVdQcWFjTjZrSmV4WUZfUlM3cHdYOHNyd3R1ekpQeUJPSlZ3eklaOUtFTzMzUnhQdUtDMmlDc1VDZw?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Investors see rising risk of SoftBank default as pressure grows on AI bets Reuters",
+        "published": "2026-11-26T08:13:44+00:00"
+      },
+      {
+        "title": "US goods trade deficit deteriorates further as AI helps to lift imports to record high",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUhkOFctdmNWVmE4V25NYVFPXy1fbmpLZnJubGRnZDZQVkk1alZaNE1hMjNJMkVxMFY5aFZVclJnTmM5WkhEVjM0OUFlMEVXc2pLX3VGMzBZOVFuZ0JqWHFTWWROTmY5dkFzMDdSTFR4THE2WEt6dmd6ZVVob1kwOFdyUHpvaVZndmExTTEtbG80VVN4?oc=5",
+        "source": "Reuters Technology",
+        "summary": "US goods trade deficit deteriorates further as AI helps to lift imports to record high Reuters",
+        "published": "2026-11-27T16:52:21+00:00"
       }
     ]
   }
