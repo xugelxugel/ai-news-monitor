@@ -1,74 +1,5 @@
 {
   "seen": {
-    "d9da6be2184e2aa6500bb164304f3256": "2026-11-28T04:18:49.015178",
-    "a800c4f7268cc6941a6c823a437bb0c9": "2026-11-28T04:18:49.015201",
-    "9409604c2ec3ab0524c6fbc32b10a8b0": "2026-11-28T04:18:49.015210",
-    "32b1b3473d2656c8f4ae436924452b49": "2026-11-28T04:18:49.015217",
-    "f8e8d69c92e90ab3c1b6373cd9919687": "2026-11-28T04:18:49.015222",
-    "2a2975f4c09fd9a2bd17f5ba41405822": "2026-11-28T04:18:49.015227",
-    "ff65b12f3778c0f1e85cdfcf766fea31": "2026-11-28T04:18:49.015233",
-    "20f9c73c96791d02ba25f60e03755c65": "2026-11-28T04:18:49.015238",
-    "911c9d7680892fc260f581a795cce8a8": "2026-11-28T04:18:49.015243",
-    "3df5ac78b6ecd5cb813d2247a4410570": "2026-11-28T04:18:49.015248",
-    "e325ac718e5e0fb28729cf2a4325e743": "2026-11-28T04:18:49.017079",
-    "b9d207fc3cda97d6c5b649c771cd0668": "2026-11-28T04:18:49.018677",
-    "8321ff650303b519d0684c144ebf5841": "2026-11-28T04:18:49.020417",
-    "68e411f70f2e15ad4d6a11e56d2e6b93": "2026-11-28T04:18:49.022536",
-    "0f20ec8434fe73a100439eaa16e3c51f": "2026-11-28T04:18:49.024362",
-    "81db670da514baaf26b828ef2d9d13a5": "2026-11-28T04:18:49.026103",
-    "21ad3a52e6c98d5244cd578877266554": "2026-11-28T04:18:49.027678",
-    "ee3b47bf73619d00023c032e048cdf0c": "2026-11-28T04:18:49.029562",
-    "daa360c3fc7376c245949efbdc164714": "2026-11-28T04:18:49.030568",
-    "77f7afc9ac781e69718ad04da99396f8": "2026-11-28T04:18:49.032200",
-    "7f787a3bdaf6c26f6ba254b344631f34": "2026-11-28T04:18:49.034120",
-    "5c7702d9391ac67e1ae678945778b299": "2026-11-28T04:18:49.035350",
-    "df1ee0e22cabacbc271a3084b617c2aa": "2026-11-28T04:18:49.036811",
-    "cabe2aea67afb233c6fff639c1c015ec": "2026-11-28T04:18:49.038157",
-    "ff0074487db062a642efd8a1b35cbcd4": "2026-11-28T04:18:49.040176",
-    "82f68817a24a22dea55d86fd73df3d4d": "2026-11-28T04:18:49.042112",
-    "500cd5f89e746df312fe5166b504a31b": "2026-11-28T04:18:49.043860",
-    "7108aebf79710df4ce1f32da207ebe75": "2026-11-28T04:18:49.045648",
-    "16b45738b04144239447cdbd952543e0": "2026-11-28T04:18:49.047627",
-    "f27ef7a9c935d33bffc34f4ee2b20553": "2026-11-28T04:18:49.049013",
-    "937015d656fbb0c10775559a2cc352b7": "2026-11-28T04:18:49.050754",
-    "62226bb106b907dd5f46c02c63852c18": "2026-11-28T04:18:49.053667",
-    "15fc33eab9c0d804a643b8eb083282cb": "2026-11-28T04:18:49.058905",
-    "523080e0ac5156d081935e4a5e5d2122": "2026-11-28T04:18:49.062412",
-    "cfcc0d61883f438869c0a0fc63c01418": "2026-11-28T04:18:49.068028",
-    "2dec4254b46a512fc2c3d74bc0f799ea": "2026-11-28T04:18:49.073763",
-    "98db31d38b50717b2cb57967ed975fcf": "2026-11-28T04:18:49.077894",
-    "4501ae18299b1239f25d85e5a12918f1": "2026-11-28T04:18:49.082506",
-    "8544dd19ad6467b41d5baf8fe912b5ec": "2026-11-28T04:18:49.086780",
-    "5225a80495bad1fc91fe2cfb3f6c4f36": "2026-11-28T04:18:49.091830",
-    "e44c195800fc77eb6f1664b112b5f70d": "2026-11-28T04:18:49.097448",
-    "210335091e5c42fc1ae83efff0a2a2a4": "2026-11-28T04:18:49.103929",
-    "d5735249d77dc9321168d22439d08c19": "2026-11-28T04:18:49.108688",
-    "1aabe111d0891ecabe50f1267b65d2a8": "2026-11-28T04:18:49.113952",
-    "6abef93b8b1f7527ce656855ab436289": "2026-11-28T04:18:49.120438",
-    "6ff4983a85a14d49a63d1dd94e913cb5": "2026-11-29T03:20:08.243253",
-    "68423e5cf564057f9285e724c50fb034": "2026-11-29T03:20:08.243273",
-    "e4d613bdad9090d7ccfb57c27a5cfd9e": "2026-11-29T03:20:08.243281",
-    "3987c4544cdffb28c141fc896271fa73": "2026-11-29T03:20:08.243287",
-    "d3778604bcc77de9496a556ce4a82fe2": "2026-11-29T03:20:08.243292",
-    "b1830e621f9f669516c3377229e63bba": "2026-11-29T03:20:08.243893",
-    "82255c15294542c7d4fe5e81ba8cb429": "2026-11-29T03:20:08.244744",
-    "57e731944484b807857e441acd7582ab": "2026-11-29T03:20:08.245339",
-    "faaaab101dea697daf068aefab4475cb": "2026-11-29T03:20:08.245730",
-    "d0d897e39c8b66b1b485e636c2ce5c63": "2026-11-29T03:20:08.246433",
-    "fe0929ed6a70eeaaeb2ea3e1d81c59a0": "2026-11-29T03:20:08.247359",
-    "bd2a9c4df9a1053f9b96d4270444fe2f": "2026-11-29T03:20:08.248023",
-    "2d6f19727786849cde1955f1142bdef8": "2026-11-29T03:20:08.248635",
-    "84632aaeb7616006923f5e82c089967a": "2026-11-29T03:20:08.249210",
-    "885ae036a53150096fd13ca6f3b895fd": "2026-11-29T03:20:08.250115",
-    "28c96c827c0a2e84bc084603086066b0": "2026-11-29T03:20:08.251986",
-    "a1032d0513a378fd673a8e6e198bf00f": "2026-11-29T03:20:08.253469",
-    "bb046bf44364c1af4bb36af232ac1f48": "2026-11-29T03:20:08.255368",
-    "4e028aef82054e26308aba82487f99c9": "2026-11-29T03:20:08.257134",
-    "dfb3789390bbf3dafc0a63db3eb6df92": "2026-11-29T03:20:08.259621",
-    "ace3d61d36c5785a37411a05d6b37e89": "2026-11-29T03:20:08.262035",
-    "524f9460bc554d0238841c4171d6d7ba": "2026-11-29T03:20:08.265232",
-    "2f7404563aa54c35bf996a26ea54d147": "2026-11-29T03:20:08.267907",
-    "ee6f43d759e068c3ed613c9d79507e5a": "2026-11-29T03:20:08.271007",
     "84c409f3f85d362f2eddfa8e66122a23": "2026-11-30T03:46:22.529008",
     "944f2102adf25367350da86e8ccd12d2": "2026-11-30T03:46:22.529029",
     "865ce55018452739f4ac3014a627c3e3": "2026-11-30T03:46:22.529035",
@@ -1668,116 +1599,75 @@
     "fac7ce4a99701a43def81d547d6cbf6d": "2026-12-28T02:25:41.298538",
     "40d25f73cb1edf0dde78c13c79a26dcc": "2026-12-28T02:25:41.301341",
     "71a8aa696f261a02ef6d5cb6ea1c7b98": "2026-12-28T02:25:41.304297",
-    "9a8f74773dabf744e6ccae36715676e3": "2026-12-28T02:25:41.306785"
+    "9a8f74773dabf744e6ccae36715676e3": "2026-12-28T02:25:41.306785",
+    "299ab4d00e3592296f1b6b90628bdf83": "2026-12-29T04:26:12.813237",
+    "25bb7aaa7797845161f699341ca4471d": "2026-12-29T04:26:12.813259",
+    "28c6b3e3761156948dca7718ac12f973": "2026-12-29T04:26:12.813269",
+    "3352176bbec7dfb39501ba21cfab6876": "2026-12-29T04:26:12.813275",
+    "4715293ab7d3b5f462d285b8fdb4945c": "2026-12-29T04:26:12.813281",
+    "dfa68437ceacf95b5836ad543f5f8dd3": "2026-12-29T04:26:12.813287",
+    "96d9869178fb21581c65f8817e6079ac": "2026-12-29T04:26:12.813292",
+    "d4558d92839fdd1b23781b7fb7c46f9f": "2026-12-29T04:26:12.813298",
+    "a28c167be68f4ce29ce3c8c7165fbc16": "2026-12-29T04:26:12.813302",
+    "be80ff765691b7a24e74291224c49d61": "2026-12-29T04:26:12.815325",
+    "fe939997577403c2a2b66c6258b1d4b8": "2026-12-29T04:26:12.816951",
+    "bb69dc8111a6c08e65b3c3e91dc20e52": "2026-12-29T04:26:12.818906",
+    "05612fd3c0d3d0bf66c818724d9f14f5": "2026-12-29T04:26:12.820478",
+    "7d928031c30a9ac0760e2ce0419d2acc": "2026-12-29T04:26:12.821529",
+    "1fb4d40c18fb94fbde40a00485aee63e": "2026-12-29T04:26:12.822680",
+    "2a7a8e964ba43fa4a0260be11688adc9": "2026-12-29T04:26:12.824378",
+    "654bc4c7b6abb1219658aa232124c3a9": "2026-12-29T04:26:12.824991",
+    "9b8c499c8c38f1d3639e7dbf0bd87d93": "2026-12-29T04:26:12.827644",
+    "b8e5977354d9c38778d2418763a7c454": "2026-12-29T04:26:12.830452",
+    "443fb3cede00394dfc0a850c3c053cfc": "2026-12-29T04:26:12.832932",
+    "515b5a70a5e95246185e1cf71e24df38": "2026-12-29T04:26:12.836951",
+    "7766c04f8db2152ea4b8a923cbd0e16b": "2026-12-29T04:26:12.838930",
+    "bbb96528cf67be0a53d4ce1cc67c9393": "2026-12-29T04:26:12.842875",
+    "c431a6a018ba1ffe0edddbb983846a9b": "2026-12-29T04:26:12.846427",
+    "90347acded89505327f0bb58fb0763b2": "2026-12-29T04:26:12.849610",
+    "e36701d4739ee359d9a2d019db6eabbf": "2026-12-29T04:26:12.853002",
+    "4da73d48e61d0d51322a873c2c89d5e0": "2026-12-29T04:26:12.856479",
+    "bd21fdfa6e421bf0da1e2e38a0c4b4db": "2026-12-29T04:26:12.860042",
+    "027dc5a315b5c41c86f05d7a6a5dd3b1": "2026-12-29T04:26:12.863221",
+    "8aff150f074f1bf8f60aa3241788f10f": "2026-12-29T04:26:12.865704",
+    "86a95ce033b64df264e33f1235d218f3": "2026-12-29T04:26:12.869315",
+    "da6304b5adec5b6844f7f8c093b2c417": "2026-12-29T04:26:12.872209",
+    "af0cc93b768e74345cf5ac60580420a9": "2026-12-29T04:26:12.876377",
+    "70a9d3b14b18276ac6fbcf8cf35bd2fe": "2026-12-29T04:26:12.879331",
+    "d6f9557fa523bbdcd4dcb9b8a1532a0c": "2026-12-29T04:26:12.880952",
+    "394d9c294814a3d227bda3e9b2663311": "2026-12-29T04:26:12.884401",
+    "c0a291a31fef6587a950ac566de2d487": "2026-12-29T04:26:12.887951",
+    "0d86d7146f5f9795e60b00185273c075": "2026-12-29T04:26:12.890804",
+    "e613fce11404a5681ba2522051b305c2": "2026-12-29T04:26:12.894239",
+    "d58abcc7550f756a687e00a84117eab4": "2026-12-29T04:26:12.897469",
+    "842a68a60817a10e373048b65072e0e9": "2026-12-29T04:26:12.900906",
+    "9e045d86a7a3973ceadb0b27e578ec2e": "2026-12-29T04:26:12.904330",
+    "80b66b16fb3ed3ba40327ce0f01bd4ba": "2026-12-29T04:26:12.910839",
+    "0aef81a003a0c6cb259aefac30f4aba8": "2026-12-29T04:26:12.920263",
+    "789d7d3c8ac3a58a8fe72ec35def78bb": "2026-12-29T04:26:12.928364",
+    "30d3c6f14f03e876ac6984043249504b": "2026-12-29T04:26:12.935268",
+    "3ea6e3cec893ca7514df537d969f48b7": "2026-12-29T04:26:12.942930",
+    "6b228b9a4f5781b12d7be343177a84db": "2026-12-29T04:26:12.950278",
+    "1a99bfebf243e4763841a5d196e11ce0": "2026-12-29T04:26:12.957392",
+    "c0590edd4142dc709a9d0539f5f374e7": "2026-12-29T04:26:12.964028",
+    "749e27b65fe8e2a643f1e56cc99692e2": "2026-12-29T04:26:12.971500",
+    "387b7968bbdcf318bbfdaa40cbcfe071": "2026-12-29T04:26:12.977300",
+    "90ae35a164b6f696accf78bc84f1f731": "2026-12-29T04:26:12.985733",
+    "692820bbacf8b0c0d68be5584d1c33d9": "2026-12-29T04:26:12.991080",
+    "052ff1a1ccd3d3c414edb144468f5c70": "2026-12-29T04:26:13.000069",
+    "a16a2c507ccd02c2099a5423e6c4e54b": "2026-12-29T04:26:13.006592",
+    "2ccdc5c82f32b908b23e99e751288baa": "2026-12-29T04:26:13.014589",
+    "be908b628efcb17413e96c993b3a5c20": "2026-12-29T04:26:13.022248",
+    "c6787d3ae2277fe5d8a355baf6b55432": "2026-12-29T04:26:13.029271",
+    "0d1e9c438070c6bfe9bb6f030d66a30b": "2026-12-29T04:26:13.034838",
+    "c5364cb69f405dfef7881fab9129be77": "2026-12-29T04:26:13.043198",
+    "3d02b673314d09a1717be101e1cb86dd": "2026-12-29T04:26:13.052914",
+    "b90a85cd505bd1397704e1b56e0d3d14": "2026-12-29T04:26:13.060417",
+    "cbe7b0520d93031894360c082a839796": "2026-12-29T04:26:13.066591",
+    "81cf913dbed9ac53fc0c9a92f7a1ff9d": "2026-12-29T04:26:13.072310",
+    "ccce0f8c4b471884d7b225ab573413dc": "2026-12-29T04:26:13.079226"
   },
   "today_articles": {
-    "2026-12-27": [
-      {
-        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-        "source": "TechCrunch",
-        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-        "published": "2026-12-26T21:30:32+00:00"
-      },
-      {
-        "title": "It’s a tough time for influencers",
-        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-        "source": "TechCrunch",
-        "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-        "published": "2026-12-26T20:56:38+00:00"
-      },
-      {
-        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-        "source": "TechCrunch",
-        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-        "published": "2026-12-26T18:25:12+00:00"
-      },
-      {
-        "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-        "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-        "source": "TechCrunch",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-        "published": "2026-12-26T16:00:00+00:00"
-      },
-      {
-        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-        "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-        "source": "TechCrunch",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-        "published": "2026-12-26T15:00:00+00:00"
-      },
-      {
-        "title": "One company says Congress just gave it a green light for deep-sea mining",
-        "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-        "source": "The Verge",
-        "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
-        "published": "2026-12-26T13:00:00+00:00"
-      },
-      {
-        "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-        "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-        "source": "The Verge",
-        "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
-        "published": "2026-12-26T12:00:00+00:00"
-      },
-      {
-        "title": "Konecta, Lenders Find Deal to Cut €1.1 Billion Debt, Raise Money",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-26/konecta-lenders-find-deal-to-cut-1-1-billion-debt-raise-money",
-        "source": "Bloomberg Technology",
-        "summary": "Private equity firm ICG has agreed to hand control of outsourcing firm Konecta to its founders and its lenders, in a deal that will cut all of the company’s senior loans and inject money, according to a statement on Saturday.",
-        "published": "2026-12-26T12:17:06+00:00"
-      },
-      {
-        "title": "Nexi Says Cyber Incident Affected About 42,000 Transactions",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-26/nexi-says-cyber-incident-affected-about-42-000-transactions",
-        "source": "Bloomberg Technology",
-        "summary": "Nexi SpA said a cyber incident it disclosed earlier this week affected a limited number of transactions and customers, as the Italian payments group sought to reassure clients over the data breach.",
-        "published": "2026-12-26T09:10:18+00:00"
-      },
-      {
-        "title": "China to Speed Up Data Rules to Back AI Training, CCTV Reports",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-        "source": "Bloomberg Technology",
-        "summary": "China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference, state broadcaster China Central Television reported on Saturday.",
-        "published": "2026-12-26T03:58:43+00:00"
-      },
-      {
-        "title": "Explainer: Here's what's in the China chip curbs bill Trump will sign",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVliSW95NnN4dG02UXJsWlVkQ0lvOTR2X2dyYkpxX3dZQWRHb0taNXBDWjN2c2trRGgzQi02Y185RGltUS0ybUNuMW1CYXRpeWRnZnJKaU90QlB1UHNmcHV1UG9RSzY0ejBoZ3FIY2hzY2t3NHBZc1RrVl9iVVdFcHFwbmI3Qm1JUzdpaFE0WTFJdWlOcTJ0NXNmdlEteGNQSWdJeTRwZ3B2UDctdF83dmRrQQ?oc=5",
-        "source": "Reuters Technology",
-        "summary": "Explainer: Here's what's in the China chip curbs bill Trump will sign Reuters",
-        "published": "2026-12-24T08:00:00+00:00"
-      },
-      {
-        "title": "Reuters | Breaking International News & Views",
-        "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE8tZ2hNa2FhcURvbGFUZGY4clA5d1FnWlJWbnIzV2dfOFVDdDRNQ25lY2s2dzFLV2ZYRHBldA?oc=5",
-        "source": "Reuters Technology",
-        "summary": "Reuters | Breaking International News & Views Reuters",
-        "published": "2005-09-10T07:49:43+00:00"
-      },
-      {
-        "title": "Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUg4YVMzSW9zcVF0R3lnRlFVNEFWVzJULV8xS1UtQS1yTjRnSy16c2c1U2N1QUlNUmFaQk5FTExobUpVbk9DbjJhWWZjT1k4MWZpQnN0VEhPUTNSTkV6ZHJia0g0WHBZTm1xUnpLUUU4MXVWQ1NwbS1CMlFrN3RId2o3X0lCTnJocGZhTmQtd00tNDFrNlJaRmk2UjQ4cFdQdkZQV1pIRVNFeGdKLXBpUmlfS2JCSWYtbHhqVw?oc=5",
-        "source": "Reuters Technology",
-        "summary": "Retail traders flock to Xerox, Kodak as cyberattacks revive analog bets Reuters",
-        "published": "2026-12-23T15:32:43+00:00"
-      },
-      {
-        "title": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdjVLeUx4QVB5eVFFQXRscGdfSHJMNEpYYzMtOTZ3NHlCMDhuWG01TV9qLUFhR2RnNFlmbU0zX2o4SnJXVGh0d0dXTkVVMEhPWmJPQ0hWaG1qc21qQ3IyVzZ4UHJIbWRSVjlCMXR1OVA0UkpERndmdFhFUzY2MHhlMjBPSEdRVmdjYjBoRFN1dw?oc=5",
-        "source": "Reuters Technology",
-        "summary": "PODCAST: Chips bill, Nike and holiday 'wellness' shopping Reuters",
-        "published": "2026-12-26T10:37:00+00:00"
-      },
-      {
-        "title": "US, China agree to extend trade truce for six months despite chip tensions",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-        "source": "Reuters Technology",
-        "summary": "US, China agree to extend trade truce for six months despite chip tensions Reuters",
-        "published": "2026-12-24T16:18:21+00:00"
-      }
-    ],
     "2026-12-28": [
       {
         "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -1981,6 +1871,470 @@
         "source": "Reuters Technology",
         "summary": "Australia's east coast battered by rare Christmas Day storms Reuters",
         "published": "2026-12-25T00:14:00+00:00"
+      }
+    ],
+    "2026-12-29": [
+      {
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "source": "TechCrunch",
+        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "published": "2026-12-28T22:30:28+00:00"
+      },
+      {
+        "title": "Can a word-guessing game keep AI under control?",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "source": "TechCrunch",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "published": "2026-12-28T21:27:00+00:00"
+      },
+      {
+        "title": "Megaspeed now faces criminal charges in Singapore",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+        "source": "TechCrunch",
+        "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+        "published": "2026-12-28T21:24:37+00:00"
+      },
+      {
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "source": "TechCrunch",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "published": "2026-12-28T20:33:01+00:00"
+      },
+      {
+        "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+        "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+        "source": "TechCrunch",
+        "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+        "published": "2026-12-28T19:41:10+00:00"
+      },
+      {
+        "title": "How Hinge is courting an AI-wary Gen Z",
+        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+        "source": "TechCrunch",
+        "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+        "published": "2026-12-28T19:08:14+00:00"
+      },
+      {
+        "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+        "source": "TechCrunch",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "published": "2026-12-28T16:00:00+00:00"
+      },
+      {
+        "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+        "source": "TechCrunch",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "published": "2026-12-28T15:00:00+00:00"
+      },
+      {
+        "title": "Energy storage had a big 2026. Its future looks even brighter.",
+        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+        "source": "TechCrunch",
+        "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+        "published": "2026-12-28T14:04:00+00:00"
+      },
+      {
+        "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+        "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+        "source": "The Verge",
+        "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
+        "published": "2026-12-28T17:16:06+00:00"
+      },
+      {
+        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+        "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+        "source": "The Verge",
+        "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+        "published": "2026-12-28T15:46:39+00:00"
+      },
+      {
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "source": "The Verge",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+        "published": "2026-12-28T15:13:10+00:00"
+      },
+      {
+        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+        "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+        "source": "The Verge",
+        "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
+        "published": "2026-12-28T14:00:00+00:00"
+      },
+      {
+        "title": "I’m ready to hand my inbox over to AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "source": "The Verge",
+        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+        "published": "2026-12-28T13:00:00+00:00"
+      },
+      {
+        "title": "The year AI broke our faith in the written world",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "source": "The Verge",
+        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+        "published": "2026-12-28T12:30:00+00:00"
+      },
+      {
+        "title": "The Pixel Tag is almost the best Android tracker around",
+        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+        "source": "The Verge",
+        "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+        "published": "2026-12-28T12:00:00+00:00"
+      },
+      {
+        "title": "The AI race to where?",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "source": "The Verge",
+        "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+        "published": "2026-12-28T12:00:00+00:00"
+      },
+      {
+        "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+        "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+        "source": "NYT Technology",
+        "summary": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
+        "published": "2026-12-28T18:18:04+00:00"
+      },
+      {
+        "title": "The Tech That Was Fixed in 2026, and Tech That Still Needs Fixing",
+        "url": "https://www.nytimes.com/2026/12/28/technology/personaltech/2026-tech-fixes.html",
+        "source": "NYT Technology",
+        "summary": "The year encapsulated the highs and lows of technology powered by artificial intelligence, from competent A.I. assistants to “pervert glasses.”",
+        "published": "2026-12-28T17:08:17+00:00"
+      },
+      {
+        "title": "A.I. Images Have Destroyed the Social Institution of Photography",
+        "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html",
+        "source": "NYT Technology",
+        "summary": "Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling the greatest rupture of our visual culture in 200 years.",
+        "published": "2026-12-28T19:58:18+00:00"
+      },
+      {
+        "title": "Not one ounce of improvement in the housing market headed into 2027, says CNBC's Diana Olick",
+        "url": "https://www.cnbc.com/video/2026/12/28/not-one-ounce-of-improvement-in-the-housing-market-headed-into-2027-says-cnbcs-diana-olick.html",
+        "source": "CNBC Technology",
+        "summary": "CNBC's Diana Olick joins 'Closing Bell' to discuss the health of the housing market.",
+        "published": "2026-12-28T20:33:57+00:00"
+      },
+      {
+        "title": "Existing home sales near 30-year low",
+        "url": "https://www.cnbc.com/video/2026/12/28/existing-home-sales-near-30-year-low.html",
+        "source": "CNBC Technology",
+        "summary": "CNBC's Diana Olick joins 'The Exchange' to report on the health of the housing industry.",
+        "published": "2026-12-28T18:48:42+00:00"
+      },
+      {
+        "title": "The housing market is still struggling, but prices keep rising. Here's why",
+        "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+        "source": "CNBC Technology",
+        "summary": "Home sales are dropping, mortgage demand is weakening and mortgage rates are rising. All would normally point to falling home prices.",
+        "published": "2026-12-28T19:56:55+00:00"
+      },
+      {
+        "title": "US Removes Chinese Memory Firm CXMT from Pentagon Blacklist",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist",
+        "source": "Bloomberg Technology",
+        "summary": "The Pentagon has removed CXMT Corp. from a blacklist of companies accused of aiding the Chinese military, a surprise decision after Beijing clashed with Washington over impending restrictions on AI chips.",
+        "published": "2026-12-29T00:23:31+00:00"
+      },
+      {
+        "title": "Singapore Wealth Manager Endowus Reports Hack of Client Data",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/singapore-wealth-manager-endowus-reports-hack-of-client-data",
+        "source": "Bloomberg Technology",
+        "summary": "Endowus Singapore Pte, an investment platform with more than S$17 billion ($13 billion) in group assets under advice as of June, has reached out to clients to let them know that some of their personal details were accessed in a Christmas Eve hack.",
+        "published": "2026-12-29T03:23:14+00:00"
+      },
+      {
+        "title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/ant-unit-robbyant-raises-898-million-for-humanoid-expansion",
+        "source": "Bloomberg Technology",
+        "summary": "Ant Group Co. unit Robbyant has raised about 6 billion yuan ($898 million) for humanoid expansion and develop its foundation models.",
+        "published": "2026-12-29T02:00:00+00:00"
+      },
+      {
+        "title": "Chinese AI Companion App Barred by Apple Scores $1 Billion Value",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-29/chinese-ai-companion-app-barred-by-apple-scores-1-billion-value",
+        "source": "Bloomberg Technology",
+        "summary": "Two-year-old Chinese AI companion app Tipsy Chat doubled its valuation to more than $1 billion in a funding round, reflecting investor appetite for practical artificial intelligence products that can generate revenue.",
+        "published": "2026-12-29T01:26:23+00:00"
+      },
+      {
+        "title": "Korea’s World-Beating Stock Rally Turns Into AI Cautionary Tale",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/korea-s-world-beating-stock-rally-turns-into-ai-cautionary-tale",
+        "source": "Bloomberg Technology",
+        "summary": "South Korean stocks went through a boom-and-bust cycle like no other in 2026, with the market turbulence setting the stage for a challenging year ahead.",
+        "published": "2026-12-28T23:30:00+00:00"
+      },
+      {
+        "title": "Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/japan-s-ai-trade-shifts-toward-small-cap-software-cyber-firms",
+        "source": "Bloomberg Technology",
+        "summary": "Japanese stock investors are increasingly turning to smaller technology companies in their hunt for winners in the AI trade, betting that growing adoption of the technology will boost earnings at cybersecurity and software firms.",
+        "published": "2026-12-28T23:11:42+00:00"
+      },
+      {
+        "title": "Bloomingdale’s CEO on Holiday Shopping Outlook",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/bloomingdale-s-ceo-on-holiday-shopping-outlook-video",
+        "source": "Bloomberg Technology",
+        "summary": "Bloomingdale’s is re-inventing the meaning of the department store, as it looks to forge a path forward and adapt to a changing consumer. Bloomberg’s Romaine Bostick sat down with CEO Olivier Bron at the NYC flagship to discuss the outlook for this holiday shopping season, and what the future holds for the retailer. (Source: Bloomberg)",
+        "published": "2026-12-28T22:23:18+00:00"
+      },
+      {
+        "title": "Nextdc Rejects Goodman, Digital Realty Bid to Take Board Seats",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/nextdc-rejects-goodman-digital-realty-bid-to-take-board-seats",
+        "source": "Bloomberg Technology",
+        "summary": "Australian data center operator Nextdc Ltd. rejected a proposal from Goodman Group and Digital Realty Trust Inc. to reshape its board and business, accusing the two rivals of attempting to seize control of the company without paying shareholders a premium.",
+        "published": "2026-12-28T22:09:22+00:00"
+      },
+      {
+        "title": "Nordstrom Forges Path Forward as a Private Company",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/nordstrom-forges-path-forward-as-a-private-company-video",
+        "source": "Bloomberg Technology",
+        "summary": "Nordstrom is marking its 125th anniversary after returning to private ownership in 2025. Romaine Bostick sits down with Nordstrom Co-CEO Pete Nordstrom, Chief Merchandising Officer Jamie Nordstrom, and Nordstrom Stores President Fanya Chandler to discuss the company’s legacy, strategy and what comes next. (Source: Bloomberg)",
+        "published": "2026-12-28T21:43:35+00:00"
+      },
+      {
+        "title": "Strategy (MSTR) Pauses BTC Buying, Repurchases $243 Million of Preferred Shares",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/strategy-mstr-pauses-btc-buying-repurchases-243-million-of-preferred-shares",
+        "source": "Bloomberg Technology",
+        "summary": "Michael Saylor’s Strategy Inc. paused its Bitcoin buying after eight consecutive weeks of purchases and bought back $243 million more of its preferred shares as unrealized losses at the largest corporate holder of the cryptocurrency swelled to around $23 billion.",
+        "published": "2026-12-28T15:11:42+00:00"
+      },
+      {
+        "title": "Market Optimism Overlooks AI Spending Risks: Noviskis",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/market-optimism-overlooks-ai-spending-risks-noviskis-video",
+        "source": "Bloomberg Technology",
+        "summary": "Jessica Noviskis, OCIO portfolio strategist at Marquette Associates, says markets underestimate AI financing risks, warning that higher borrowing costs and weaker capital spending could hurt economic growth and consumption. She speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+        "published": "2026-12-28T15:14:10+00:00"
+      },
+      {
+        "title": "Trades That Defined 2026",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/trades-that-defined-2026-video",
+        "source": "Bloomberg Technology",
+        "summary": "War upended the economics of global commerce. Artificial intelligence engulfed the capital markets. Resurgent inflation drove borrowing costs higher. Even by the febrile standards of recent years, 2026 offered extraordinary ways to make and lose money. Beth Williams reports. (Source: Bloomberg)",
+        "published": "2026-12-28T14:39:26+00:00"
+      },
+      {
+        "title": "Electrolux Cyberattack May Have Exposed Australian Customer Data",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/electrolux-cyberattack-may-have-exposed-australian-customer-data",
+        "source": "Bloomberg Technology",
+        "summary": "Swedish appliance maker Electrolux AB said hackers may have collected customers’ credit card details for nearly four months in a cyberattack targeting its Australian online stores.",
+        "published": "2026-12-28T14:13:25+00:00"
+      },
+      {
+        "title": "Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/anthropic-faces-greater-scrutiny-in-2027-on-sales-and-ai-safety",
+        "source": "Bloomberg Technology",
+        "summary": "After record-breaking IPO, the AI model maker gets used to life as a public company",
+        "published": "2026-12-28T12:02:01+00:00"
+      },
+      {
+        "title": "Why We're Still Learning From Perry Mehrling (1959-2026)",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-28/why-we-re-still-learning-from-perry-mehrling-1959-2026-video",
+        "source": "Bloomberg Technology",
+        "summary": "Economist, historian, and professor Perry Mehrling was a friend of Odd Lots. As both a teacher to many and a longtime guest of the show, he changed the way we and others (in academia, on Wall Street, and beyond) think about money and its central role in our world. Sadly, Perry passed away unexpectedly in October. Today's episode is a tribute to Perry, and to celebrate his life and his work, we’re speaking to three perfect guests — Iñaki Aldasoro, Brendan Greeley, and Nathan Tankus — who knew ...",
+        "published": "2026-12-28T09:15:44+00:00"
+      },
+      {
+        "title": "EQT Lifts Kakaku Offer Again, Prolonging Battle With Bain, Oasis",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/eqt-lifts-kakaku-offer-again-prolonging-battle-with-bain-oasis",
+        "source": "Bloomberg Technology",
+        "summary": "EQT AB raised its offer price for Kakaku.com Inc., extending its campaign to privatize the Japanese internet services company even after key investor Oasis Management Co. signaled support for a rival bid by Bain Capital.",
+        "published": "2026-12-28T08:01:43+00:00"
+      },
+      {
+        "title": "Megaspeed Charged by Singapore for Smuggling Nvidia Chips",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges",
+        "source": "Bloomberg Technology",
+        "summary": "Singapore on Monday became the first country to bring criminal charges against Megaspeed International Pte, signaling the city-state’s resolve to clamp down on the smuggling of Nvidia Corp.’s AI chips to China.",
+        "published": "2026-12-28T02:29:38+00:00"
+      },
+      {
+        "title": "India Police Arrest Couple After Banks Face Rash of Cyberattacks",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-police-arrest-shruti-mayur-bafna-banks-maharashtra-cyberattacks",
+        "source": "Bloomberg Technology",
+        "summary": "Indian police have made arrests in connection with a cyberattack on state-run Bank of Maharashtra, one of several recent cybersecurity incidents at the nation’s lenders that underscore the challenges of securing India’s increasingly digital financial system.",
+        "published": "2026-12-28T06:19:50+00:00"
+      },
+      {
+        "title": "Quantum Computing Threat Offers Thales Years of Hardware Demand",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-28/quantum-computing-threat-offers-thales-years-of-hardware-demand",
+        "source": "Bloomberg Technology",
+        "summary": "French defense company Thales SA expects to benefit from a multibillion-dollar wave of spending as companies upgrade encryption to guard against threats posed by quantum computing.",
+        "published": "2026-12-28T05:15:00+00:00"
+      },
+      {
+        "title": "Banks’ new No. 1 priority: Keeping hackers out, whatever it costs",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbzRBcXdKQUV5X0hOUG13dTlHVlhTQ0tob3ZUQWR5M0REazJTSU5WVnlRWURpZHJQaEItY3pvZEdSRlZkQmVoalZDM3VfOWo4eVZzQUJJQlMxQXhEelRNNk04eFFGNGNndFNsclBoaWpxUzRDODNxR1dXMU80Y1F3Q1F6eE9taWw5TncwUG5NRnZ0ZVVrTUV5WTdaay1JMWhkenR0cmc5QXBhVGNXbTlab0YwWTJQNkQ5Q2kyUDgtR3pHTktDTFhkQ0pQTHY?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Banks’ new No. 1 priority: Keeping hackers out, whatever it costs Reuters",
+        "published": "2026-12-28T17:06:51+00:00"
+      },
+      {
+        "title": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdzlfaDFKRnBhSERhTWtoc3RQNXRoQThsWDU0R1ZTbnBPWnE4MjNTQy1pNFU0cEVDZUNVdUQwNkM4RzFtandfVVRJUlpUNUxJV3JXc0FhZW1DM2VfZ3U3aVlKNzdkYkdjZVJWa201cXBzQ29ocDU1Mmdwd3o5a1kwV0tPbFdtbldFNDlvVWpKdU9ESFNFY1BlbkYxdVNkd0RWZVJCeHR6OXpNWkpyakEtY0xDYXotUXpCaTI4eQ?oc=5",
+        "source": "Reuters Technology",
+        "summary": "EXCLUSIVE: Chinese banks to raise cybersecurity spending in 2027 as AI hacking fears mount, sources say Reuters",
+        "published": "2026-12-28T10:10:57+00:00"
+      },
+      {
+        "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
+        "source": "Reuters Technology",
+        "summary": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows Reuters",
+        "published": "2026-12-29T02:10:38+00:00"
+      },
+      {
+        "title": "UK watchdog tells consumers not to share bank details with AI agents",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVUxuSlJnS1lQNkg1X2FFNUJNVUVlUi1NbktOMUZvR3U2blFrRW5BZ1JkSVhRdk01cGhDUUdMYlgtSEZqbzVybC1TZjJxZWsyQXNWbHo1cEFhd1hzQ3VRVGJIQzFpRE5RR0lCVWZtWjRhNTI3dDYwTFZPQzFDemlKaUJ5Mk1oS21NZFUtRDlFM3dlbGNzekl6eDFJc1UxcHhZdlB6RGkyY1VXdjJrbFlGQkN3Z2xkNm9NUFE?oc=5",
+        "source": "Reuters Technology",
+        "summary": "UK watchdog tells consumers not to share bank details with AI agents Reuters",
+        "published": "2026-12-29T01:37:11+00:00"
+      },
+      {
+        "title": "China submits draft AI bill to top legislature for first review, Xinhua reports",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN3M0YlZWdWhPZEV4LVc5TUUxaC12THVZY3Y1c3lYS1dIaThpeXp4X2g0MHZ5S2JwZ0lrZ0t3dzI1NW81UEl1ZVBQSkxfOEE5WDc2MFFLUml1dVU4VlFXcm9ucmNWODRHQ0JqOHJWb0g1LTNVU0RvTm1iRUJpUHJlZDJqdUw1aVdhS3VySlJyVk9DR1l4bHRFWXRfY1BoWEZpOXVwSFcwbWVvRUptQ3JoVzRpeHl1bElBOUE?oc=5",
+        "source": "Reuters Technology",
+        "summary": "China submits draft AI bill to top legislature for first review, Xinhua reports Reuters",
+        "published": "2026-12-28T02:27:00+00:00"
+      },
+      {
+        "title": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQzBQazRzZzhCT1UyUkFfcWFTZ1lRU3ZicEx5b04zbGZwS0JGUERsODVtWF9pbUVWUjVkbVBkZ3YtV0pLX3Ixa3BYZWdSSVZvVndqd0pWdEFGeDF4N2xSakJNVFRjTHR6ZUJrSlNtajl4cjZWSXFrQjJZaGRRMmUzdHVtajFFWW9pdWx2UE5WS1N5N2FEcWVyNkRMdVowX1hoOURKc2k3UnJ2dER0bFdHZGxJQ1dkaUdaOHFUbEdJTEFiWlk?oc=5",
+        "source": "Reuters Technology",
+        "summary": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service Reuters",
+        "published": "2026-12-28T10:09:23+00:00"
+      },
+      {
+        "title": "Prysmian to acquire TKH Group's optical fibre business for $240 million",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNDBtcFI5OUE0YWR3V0xWaHh0VGlObXlMSHNQUS1wWURjanI4ZEh4UGNhaEZYM084LWlTMkg0eEpPSFNfME1hMDg3YnZuNk1FT2thQkxpX1QteFByUjNndVh4THVPd19McEN1MU9jajVpU3dBNTl4WnpWZTJCVGJnM3N1OVQxaFVYNzlMSkdfbXlyODR6U0d2dlRLYkVuMTZJY09mY2U1ZUwwdm1rMGc?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Prysmian to acquire TKH Group's optical fibre business for $240 million Reuters",
+        "published": "2026-12-28T16:43:28+00:00"
+      },
+      {
+        "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSktwR3FRM05xR1I1R085dVpRZFptUGppOTV3cHV2TS1oWkFma0ZHUWRVUFFQOG80VmQtS21IcENPci1nOVVteWJWWU1UMzIxZWg4ZUhLWHl1a0pGRm9tbVFWQnBWTVlpaWViTHp3eU5LTlR2ZUc1WVdkejlIbkFkek5rQ0xiUXJVMFFPQ0RrbXpzdHMwU0pOc3dxQWhlZVhnLXRWdExiOWlweDFYdWYwOXRSZWNtQW9iTl9rcENFWQ?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Ant Group-founded AI firm Robbyant raises $840 million in funding round Reuters",
+        "published": "2026-12-29T03:13:40+00:00"
+      },
+      {
+        "title": "As AI raises cyber risks for financial firms, what does it mean for consumers?",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcldFVzFQSnVhWVBDYnV6ZUcxclMwbDhrb1ZGUTdBMzB3R1Y2OWdCa1U0R0JVT1JZVF9LZ1U5YVJxSDh6ZlVfUUV5S1RtUUcyQmt4TGcwNm16elVCclBxTUJIdl9kemdCMEVGTGduLVZMOWpFaHl5MDVxNEl2QWJTdU1wX1V5akIyX2h5RVhiYWplcWw4RWhzNFMyTGIwUXBFVDEyamNmd3ZlVGVudVY4eGxDNnJLMG1MWWc?oc=5",
+        "source": "Reuters Technology",
+        "summary": "As AI raises cyber risks for financial firms, what does it mean for consumers? Reuters",
+        "published": "2026-12-28T13:17:07+00:00"
+      },
+      {
+        "title": "Trump calls Taiwan part of China in social media post",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Trump calls Taiwan part of China in social media post Reuters",
+        "published": "2026-12-28T14:38:41+00:00"
+      },
+      {
+        "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana Reuters",
+        "published": "2026-12-29T04:18:52+00:00"
+      },
+      {
+        "title": "US stock bull market under pressure as 2027 kicks off",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
+        "source": "Reuters Technology",
+        "summary": "US stock bull market under pressure as 2027 kicks off Reuters",
+        "published": "2026-12-28T22:43:11+00:00"
+      },
+      {
+        "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show Reuters",
+        "published": "2026-12-28T20:49:47+00:00"
+      },
+      {
+        "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+        "source": "Reuters Technology",
+        "summary": "China's lab-grown diamond boom, fading demand squeeze global industry Reuters",
+        "published": "2026-12-27T08:00:00+00:00"
+      },
+      {
+        "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year Reuters",
+        "published": "2026-12-28T01:28:50+00:00"
+      },
+      {
+        "title": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVDhsaVRmaDhHZnJuaFBEVUd3QXZKS09CZGdCSUd6T2lWdEViNUxfQnF0c1NFLTQ3TXdPd1QzU2w0ZXJVTFhqWGFXRmRfUjNxdlJCbU9xb2ZXU2J1Y3g2ZzVwcUhEeE80RmdRSG0yVDlxZUJCNERjX0JqZG0wcGpxV2NKbl9nOWdpaXdqRnV2RmtMQm5zSkp0LXc5ajROZG4zXy1LTkVtazBDUDNoaUlYaFZR?oc=5",
+        "source": "Reuters Technology",
+        "summary": "TIM drops board review of Italy's bid for EU-backed AI gigafactory, sources say Reuters",
+        "published": "2026-12-28T17:17:15+00:00"
+      },
+      {
+        "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
+        "source": "Reuters Technology",
+        "summary": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba Reuters",
+        "published": "2026-12-29T03:01:44+00:00"
+      },
+      {
+        "title": "France's Mistral says security incident hit sandboxes",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFI0RHpqbEw2WUNwM2FlbTdGQkhsME8xaU8wekFhRU10N2RmZ2prMlozSmd3ZWVQWVM0RjU4RUJGeE1IT1lIU21MZDhtRTZlMTdlSVR4c29QYk45VmhFakxiVnZxYXl1NnNoMVg0czJWZWY1c3BxUUdNeUNlUlN2eHhxWmdGMW5YbTR6NjUySVNVRU1CX1A4N3IwSjhKNU1JZklld2NWSnY?oc=5",
+        "source": "Reuters Technology",
+        "summary": "France's Mistral says security incident hit sandboxes Reuters",
+        "published": "2026-12-27T23:58:00+00:00"
+      },
+      {
+        "title": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQUUzWGtEZGhQN2tPQnNGemkyb3NCemJvSS1hdGRYT0p3Z0tzTVZxUWd0N0p6blR4U2diUV9nMlRwUG4taW1sU05wR0huM2ticEpHMnhJRUd3TXhTN29mSk84SGwtNVc1THZtWHlJUVYwanM1MTI2STAtYm9OUXJTa2tLb1FLQzA1ZGp1X3ZxZ25HZDBuSlB1cVEzaVpaUXRuc1VMZi1CczVGeGd5RWgtODNLRmd2U3NobmhGS04xRVJXV2xYMFJ1VHJR?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Australia's NEXTDC rebuffs Goodman-Digital Realty proposal, tells them to pay up for control Reuters",
+        "published": "2026-12-29T01:40:56+00:00"
+      },
+      {
+        "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
+        "source": "Reuters Technology",
+        "summary": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats Reuters",
+        "published": "2026-12-29T02:34:54+00:00"
+      },
+      {
+        "title": "Israel to reassess natural gas export policy as local AI energy needs grow",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGQ0VlFUZFRENWFrQmRkUHlkWF9CVk91cjdpb0g0Wi1PNUxNRkxFbEJCLWtOMnlTMWZnN0ZNRE1qQkMxVC0xS29ZcXRhdzdURkY1RzFkMFpvYWp2TVJaY2haR0FkbzF4UndDLUtialowbVpIQ0pKcVRpYlNyVWktUWRycnVEU19vVGcyOG9BZmVrT2J0UVpXbzRXOG1ySGNOVnZPYWs4cnNmWkVwbGRac0Q1ejVSWWh4UHJjZQ?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Israel to reassess natural gas export policy as local AI energy needs grow Reuters",
+        "published": "2026-12-28T12:33:07+00:00"
+      },
+      {
+        "title": "Swisscom CEO says cyberattacks have surged since late September",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOXVrcHpERmF5TFZYZXF4MzdTNWdfTVZpaVFaQXNZb21qNUxXRExWVGVySTBPOXJPX1cyT2FhVHRseG42a2dRM0gxZzFWZkN6dXhsOXpMSExDNmI4TUFKNmRPVDNuNkZnSFM3MkNqcmFrRmRNLW9TYWVJalJzRm8zVy00Y3ZGM1hNdHkyeGFaX1ZRSVJfdXFWajZNOVpjM09FemxiS0VDaloxTUQxV1J6UkJPUG1oYU0?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Swisscom CEO says cyberattacks have surged since late September Reuters",
+        "published": "2026-12-28T07:17:56+00:00"
+      },
+      {
+        "title": "Investor risk aversion flares after US attacks on Cuba",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5",
+        "source": "Reuters Technology",
+        "summary": "Investor risk aversion flares after US attacks on Cuba Reuters",
+        "published": "2026-12-28T14:33:30+00:00"
+      },
+      {
+        "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
+        "source": "Reuters Technology",
+        "summary": "South Korea to begin work on nuclear-powered submarine, seeks US fuel Reuters",
+        "published": "2026-12-26T04:19:00+00:00"
       }
     ]
   }
